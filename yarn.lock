@@ -10002,7 +10002,7 @@ __metadata:
     react-chartjs-2: "npm:5.3.1"
     react-dom: "npm:19.2.7"
     react-icons: "npm:5.5.0"
-    redoc: "npm:2.5.3"
+    redoc: "npm:2.5.4"
     reflect-metadata: "npm:0.2.2"
     request-ip: "npm:3.3.0"
     start-server-and-test: "npm:3.0.13"
@@ -10957,9 +10957,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"redoc@npm:2.5.3":
-  version: 2.5.3
-  resolution: "redoc@npm:2.5.3"
+"redoc@npm:2.5.4":
+  version: 2.5.4
+  resolution: "redoc@npm:2.5.4"
   dependencies:
     "@redocly/openapi-core": "npm:^1.34.15"
     classnames: "npm:^2.3.2"
@@ -10988,7 +10988,7 @@ __metadata:
     react: ^16.8.4 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.4 || ^17.0.0 || ^18.0.0 || ^19.0.0
     styled-components: ^4.1.1 || ^5.1.1 || ^6.0.5
-  checksum: 10c0/7a6258e91f5a9784afbe3181ba825e355b3b5de92c4ee3fd769b126e535500ca0430875925aa74ee70b6d6c35b3cc6528bde94706387eee66c5213f753aa6f2d
+  checksum: 10c0/9e78b8315776a5a4be8a900cea47b83e0e75f2b34ea345e5e436b26c9ad4a2c8bc5e86b7f9f5454e75d5ab5f936094ec8f5ef023a5b1143ece2aea35134b54a9
   languageName: node
   linkType: hard
 
