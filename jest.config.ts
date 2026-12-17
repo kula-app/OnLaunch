@@ -20,6 +20,9 @@ const customJestConfig: jest.Config = {
   coverageDirectory: "./coverage",
   coverageReporters: ["cobertura", ["text", { skipFull: true }], "html"],
   moduleDirectories: ["node_modules", "<rootDir>/"],
+  moduleNameMapper: {
+    "^@/(.*)$": "<rootDir>/src/$1",
+  },
   testEnvironment: "jest-environment-jsdom",
   setupFilesAfterEnv: ["<rootDir>/jest-setup.ts"],
 };

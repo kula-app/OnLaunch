@@ -1,4 +1,5 @@
 "use client";
+import { loadClientConfig } from "@/config/loadClientConfig";
 import {
   Box,
   Heading,
@@ -13,7 +14,11 @@ import {
 export const FetchMessagesFromAPISection: React.FC<{
   apiKey: string | null | undefined;
 }> = ({ apiKey }) => {
-  const endpoint = `https://api.onlaunch.app/api/v0.2/messages`;
+  const config = loadClientConfig();
+  const endpoint = new URL(
+    "/api/v0.2/messages",
+    config.baseConfig.url,
+  ).toString();
 
   return (
     <VStack w={"full"} gap={4}>
