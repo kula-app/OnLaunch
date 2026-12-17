@@ -114,8 +114,15 @@ export const UI: React.FC<{
 
     setRefreshTimestamp(timestamp);
 
-    // Create a timeout to refresh the messages at the closest timestamp
-    const timeout = setTimeout(() => {
+    let timeout: ReturnType<typeof setTimeout>;
+    const refreshAtTimestamp = () => {
+      const remaining = timestamp.getTime() - Date.now();
+      if (remaining > 0) {
+        // Longer delays overflow the browser's signed 32-bit timer and fire immediately.
+        timeout = setTimeout(refreshAtTimestamp, Math.min(remaining, 2 ** 31 - 1));
+        return;
+      }
+
       refreshActiveMessages();
       refreshPlannedMessages();
       refreshPastMessages();
@@ -127,7 +134,8 @@ export const UI: React.FC<{
         isClosable: true,
         duration: 6000,
       });
-    }, timestamp.getTime() - Date.now());
+    };
+    refreshAtTimestamp();
 
     // Clear the timeout when the component is unmounted
     return () => clearTimeout(timeout);
